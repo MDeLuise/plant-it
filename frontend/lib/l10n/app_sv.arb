@@ -1,0 +1,368 @@
+{
+  "searchYourPlants": "Sök bland dina växter",
+  "filterActivities": "Filtrera aktiviteter",
+  "filter": "Filtrera",
+  "eventTypes": "Händelsetyper",
+  "nEventTypes": "{count} {count, plural, =1{händelsetyp} other{händelsetyper}}",
+  "@nEventTypes": {
+    "description": "A plural event type message",
+    "placeholders": {
+      "count": {
+        "type": "num",
+        "format": "compact"
+      }
+    }
+  },
+  "whichEventsYouWantToAdd": "Vilka händelsetyper vill du lägga till?",
+  "plants": "Växter",
+  "nPlants": "{count} {count, plural, =1{växt} other{växter}}",
+  "@nPlants": {
+    "description": "A plural plant message",
+    "placeholders": {
+      "count": {
+        "type": "num",
+        "format": "compact"
+      }
+    }
+  },
+  "whichPlantsYouWantToAdd": "Vilka växter vill du lägga till?",
+  "error": "Fel",
+  "tryAgain": "Försök igen",
+  "confirmDelete": "Bekräfta borttagning",
+  "areYouSureYouWantToDeleteThisEvent": "Vill du ta bort den här händelsen?",
+  "cancel": "Avbryt",
+  "delete": "Ta bort",
+  "eventDeleted": "Händelsen har tagits bort",
+  "edit": "Redigera",
+  "eventCreated": "Händelsen har skapats",
+  "markDone": "Markera som klar",
+  "reminder": "Påminnelse",
+  "back": "Tillbaka",
+  "next": "Nästa",
+  "confirm": "Bekräfta",
+  "createEvent": "Skapa händelse",
+  "create": "Skapa",
+  "eventsCreated": "Händelserna har skapats",
+  "save": "Spara",
+  "editTheEvent": "Redigera händelse",
+  "eventUpdated": "Händelsen har uppdaterats",
+  "selectTheEventType": "Välj händelsetyp",
+  "selectThePlant": "Välj växt",
+  "nextActions": "Att göra härnäst",
+  "home": "Hem",
+  "calendar": "Kalender",
+  "search": "Sök",
+  "more": "Mer",
+  "addPlant": "Lägg till växt",
+  "add": "Lägg till",
+  "plantAdded": "Växten har lagts till",
+  "location": "Plats",
+  "name": "Namn",
+  "price": "Pris",
+  "editPlant": "Redigera växt",
+  "plantUpdated": "Växten har uppdaterats",
+  "deleteImage": "Ta bort bild",
+  "areYouSureYouWantToDeleteThisImage": "Vill du ta bort den här bilden?",
+  "info": "Info",
+  "imageInfo": "Bildinformation",
+  "ok": "OK",
+  "download": "Hämta",
+  "unsetAsAvatar": "Sluta använda som profilbild",
+  "setAsAvatar": "Använd som profilbild",
+  "information": "Information",
+  "care": "Skötsel",
+  "reminders": "Påminnelser",
+  "events": "Händelser",
+  "gallery": "Galleri",
+  "duplicate": "Duplicera",
+  "plantDuplicated": "Växten har duplicerats",
+  "plantDeleted": "Växten har tagits bort",
+  "searchGreenFriends": "Sök efter växtarter",
+  "note": "Anteckning",
+  "update": "Uppdatera",
+  "custom": "egen",
+  "floraCodex": "Flora Codex",
+  "seller": "Säljare",
+  "remove": "Ta bort",
+  "createEventType": "Skapa händelsetyp",
+  "selectAColor": "Välj färg",
+  "select": "Välj",
+  "whichColorYouWantToUse": "Vilken färg vill du använda?",
+  "description": "Beskrivning",
+  "whichIconYouWantToUse": "Vilken ikon vill du använda?",
+  "filterIcons": "Filtrera ikoner",
+  "insertAName": "Ange ett namn",
+  "editEventType": "Redigera händelsetyp",
+  "eventTypeUpdated": "Händelsetypen har uppdaterats",
+  "areYouSureYouWantToDeleteTheEventTypeAndAllLinkedEvents": "Vill du ta bort händelsetypen och alla händelser av den typen?",
+  "eventTypeDeleted": "Händelsetypen har tagits bort",
+  "createReminder": "Skapa påminnelse",
+  "reminderCreated": "Påminnelsen har skapats",
+  "whichEventTypeYouWantToSet": "Vilken händelsetyp ska påminnelsen gälla?",
+  "quantity": "Antal",
+  "whichPlantsYouWantToSet": "Vilken växt ska påminnelsen gälla?",
+  "editReminder": "Redigera påminnelse",
+  "reminderUpdated": "Påminnelsen har uppdaterats",
+  "whichEventsYouWantToSet": "Vilken händelsetyp ska påminnelsen gälla?",
+  "reminderDeleted": "Påminnelsen har tagits bort",
+  "areYouSureYouWantToDeleteTheReminder": "Vill du ta bort påminnelsen?",
+  "dataSources": "Datakällor",
+  "configureTheFloraCodexSettings": "Inställningar för Flora Codex",
+  "insertTheFloraCodexApiKey": "Ange API-nyckeln för Flora Codex",
+  "enterApiKey": "Ange API-nyckel",
+  "enableDataSource": "Aktivera datakälla",
+  "apiKey": "API-nyckel",
+  "notProvided": "inte angiven",
+  "appInfo": "Appinformation",
+  "appVersion": "Appversion",
+  "sourceCode": "Källkod",
+  "support": "Stöd oss ♥️",
+  "notifications": "Aviseringar",
+  "enableNotifications": "Aktivera aviseringar",
+  "selectWeekdaysAndTimes": "Välj veckodagar och tider",
+  "pickTime": "Välj tid",
+  "done": "Klar",
+  "aboutPlantIt": "Om Plant-it",
+  "manageTheEventTypes": "Hantera händelsetyper",
+  "manageTheReminders": "Hantera påminnelser",
+  "manageTheDataSources": "Hantera datakällor",
+  "configureWhenAndIfNotificationsAreReceived": "Välj om och när du vill få aviseringar",
+  "detailsAboutTheApp": "Mer om appen",
+  "yourSupportHelpsUsGrow": "Ditt stöd hjälper oss att växa!",
+  "supportTheProject": "Stöd projektet",
+  "whySupportPlantIt": "Varför stödja Plant-it?",
+  "openSourceProjectThatBenefitsEveryone": "Plant-it är ett projekt med öppen källkod som alla har nytta av.",
+  "yourDonationsHelpUsImproveTheApp": "Dina gåvor hjälper oss att förbättra appen.",
+  "supportNewFeaturesAndUpdates": "Bidra till nya funktioner och uppdateringar.",
+  "donateNow": "Ge ett bidrag",
+  "createSpecies": "Lägg till art",
+  "speciesCreated": "Arten har lagts till",
+  "avatar": "Profilbild",
+  "noAvatar": "Ingen profilbild",
+  "uploadPhoto": "Ladda upp foto",
+  "choosePhoto": "Välj foto",
+  "noPhoto": "Inget foto",
+  "useWebImage": "Använd bild från webben",
+  "url": "Webbadress",
+  "light": "Ljus",
+  "humidity": "Luftfuktighet",
+  "temperature": "Temperatur",
+  "ph": "pH",
+  "genus": "Släkte",
+  "family": "Familj",
+  "synonym": "Synonym",
+  "addSynonym": "Lägg till synonym",
+  "classification": "Klassificering",
+  "species": "Art",
+  "synonyms": "Synonymer",
+  "editSpecies": "Redigera art",
+  "speciesUpdated": "Arten har uppdaterats",
+  "addToCollection": "Lägg till i samlingen",
+  "showNextNotificationsDateTime": "Visa datum och tid för kommande aviseringar",
+  "date": "Datum",
+  "plant": "Växt",
+  "low": "Litet",
+  "medium": "Måttligt",
+  "high": "Stort",
+  "sunlight": "Ljusbehov",
+  "min": "min",
+  "max": "max",
+  "errorWithMessage": "Fel: {message}",
+  "@errorWithMessage": {
+    "description": "An error with a message",
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "color": "Färg",
+  "red": "röd",
+  "green": "grön",
+  "blue": "blå",
+  "white": "vit",
+  "teal": "blågrön",
+  "yellow": "gul",
+  "icon": "Ikon",
+  "every": "Intervall",
+  "repeatAfter": "Upprepa efter",
+  "frequencyEvery": "{quantity, plural, =1{Varje {unit, select, days{dag} weeks{vecka} months{månad} other{år}}} =2{{unit, select, days{Varannan dag} weeks{Varannan vecka} months{Varannan månad} other{Vartannat år}}} other{{quantity} {unit, select, days{dagars} weeks{veckors} months{månaders} other{års}} intervall}}",
+  "@frequencyEvery": {
+    "description": "A representation of frequency",
+    "placeholders": {
+      "quantity": {
+        "type": "num",
+        "format": "compact"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "afterMessage": "Efter {quantity} {quantity, plural, =1{{unit, select, days{dag} weeks{vecka} months{månad} other{år}}} other{{unit, select, days{dagar} weeks{veckor} months{månader} other{år}}}}",
+  "@afterMessage": {
+    "description": "A representation of after",
+    "placeholders": {
+      "quantity": {
+        "type": "num",
+        "format": "compact"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "frequency": "{quantity} {quantity, plural, =1{{unit, select, days{dag} weeks{vecka} months{månad} other{år}}} other{{unit, select, days{dagar} weeks{veckor} months{månader} other{år}}}}",
+  "@frequency": {
+    "description": "A representation of time",
+    "placeholders": {
+      "quantity": {
+        "type": "num",
+        "format": "compact"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "day": "dag",
+  "week": "vecka",
+  "month": "månad",
+  "year": "år",
+  "reminderDescription": "{quantity, plural, =1{Varje {unit, select, days{dag} weeks{vecka} months{månad} other{år}}} =2{{unit, select, days{Varannan dag} weeks{Varannan vecka} months{Varannan månad} other{Vartannat år}}} other{{quantity} {unit, select, days{dagars} weeks{veckors} months{månaders} other{års}} intervall}} från {startDate}{endDate, select, null {} other { till {endDate}}}",
+  "@reminderDescription": {
+    "description": "A description of reminder",
+    "placeholders": {
+      "quantity": {
+        "type": "num",
+        "format": "compact"
+      },
+      "unit": {
+        "type": "String"
+      },
+      "startDate": {
+        "type": "DateTime",
+        "format": "yMd"
+      },
+      "endDate": {
+        "type": "String"
+      }
+    }
+  },
+  "start": "Start",
+  "plantClassificationInfo": "{name} tillhör arten |{species}|{genus, select, null {} other {, släktet |{genus}|}}{family, select, null {} other {, familjen |{family}|}}.",
+  "@plantClassificationInfo": {
+    "description": "A description of a plant classification",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "species": {
+        "type": "String"
+      },
+      "genus": {
+        "type": "String"
+      },
+      "family": {
+        "type": "String"
+      }
+    }
+  },
+  "speciesSynonyms": "{synonyms, select, null {{species} har inga synonymer} other {{species} kallas även {synonyms}}}.",
+  "@speciesSynonyms": {
+    "description": "A list of species synonyms",
+    "placeholders": {
+      "synonyms": {
+        "type": "String"
+      },
+      "species": {
+        "type": "String"
+      }
+    }
+  },
+  "speciesClassificationInfo": "{species} tillhör {genus, select, null {ett okänt släkte} other {släktet |{genus}|}} och {family, select, null {en okänd familj} other {familjen |{family}|}}.",
+  "@speciesClassificationInfo": {
+    "description": "A description of a plant classification",
+    "placeholders": {
+      "species": {
+        "type": "String"
+      },
+      "genus": {
+        "type": "String"
+      },
+      "family": {
+        "type": "String"
+      }
+    }
+  },
+  "eventType": "Händelsetyp",
+  "end": "Slut",
+  "databaseAndCache": "Databas och cache",
+  "manageDatabaseAndCache": "Hantera inställningar för databas och cache",
+  "clearCache": "Rensa cache",
+  "cacheCleaned": "Cachen har rensats",
+  "noSynonyms": "Inga kända synonymer",
+  "areYouSureYouWantToDeleteThisPlant": "Vill du ta bort den här växten?",
+  "areYouSureYouWantToDeleteThisSpecies": "Vill du ta bort den här arten och alla dina växter av den arten?",
+  "speciesDeleted": "Arten har tagits bort",
+  "noPlantsFound": "Inga växter hittades",
+  "yourPlantWillAppearHere": "Dina växter visas här när du har lagt till dem i samlingen.",
+  "howToAddPlants": "Så lägger du till växter",
+  "addPlantInstruction": "I appen kan du samla växter av olika arter.\n\nFör att lägga till en växt söker du först efter arten eller lägger till en ny art. Sedan kopplar du växten till arten.\n\nBörja med att söka efter en art.",
+  "searchASpecies": "Sök efter en art",
+  "noSpeciesFound": "Inga arter hittades",
+  "searchAndAddSpeciesInstructions": "Du kan lägga till en ny art eller ansluta appen till en tjänst för att få tillgång till fler arter.",
+  "connectToAService": "Anslut till en tjänst",
+  "noInfoAvailable": "Information saknas",
+  "noReminder": "Det finns inga påminnelser.\n\nSkapa en påminnelse för dina växter så får du aviseringar och kan se vad du behöver göra härnäst.",
+  "today": "I dag",
+  "tomorrow": "I morgon",
+  "yesterday": "I går",
+  "inTime": "om {quantity} {quantity, plural, =1{{unit, select, days{dag} weeks{vecka} months{månad} other{år}}} other{{unit, select, days{dagar} weeks{veckor} months{månader} other{år}}}}",
+  "@inTime": {
+    "description": "In quantity time",
+    "placeholders": {
+      "quantity": {
+        "type": "num",
+        "format": "compact"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "agoTime": "för {quantity} {quantity, plural, =1{{unit, select, days{dag} weeks{vecka} months{månad} other{år}}} other{{unit, select, days{dagar} weeks{veckor} months{månader} other{år}}}} sedan",
+  "@agoTime": {
+    "description": "Ago quantity time",
+    "placeholders": {
+      "quantity": {
+        "type": "num",
+        "format": "compact"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "additionalInfo": "Mer information",
+  "floraCodexDescription": "Flora Codex är en tjänst som ger dig tillgång till en omfattande databas med växtarter. Där finns bland annat vetenskapliga och vardagliga namn på växterna. Du behöver en API-nyckel för att använda tjänsten.",
+  "floraCodexGetApiKey": "Hämta din API-nyckel på webbplatsen för Flora Codex",
+  "reloadNotificationMessages": "Läs in aviseringstexterna på nytt",
+  "notificationMessagesReloaded": "Aviseringstexterna har lästs in på nytt. Starta om appen.",
+  "notificationTitle1": "Hoppsan, nu hände det igen!",
+  "notificationTitle2": "Nödrop från en växt!",
+  "notificationTitle3": "Dags att lyssna på växterna!",
+  "notificationTitle4": "Håll ut, lilla växt!",
+  "notificationTitle5": "Dags för en energikick!",
+  "notificationTitle6": "Nu är det upp till dig!",
+  "notificationTitle7": "Kalla in de gröna fingrarna!",
+  "notificationTitle8": "Har du glömt din gröna vän?",
+  "notificationBody1": "|emoji| |plantName| behöver |eventType|. Låt inte växten vänta!",
+  "notificationBody2": "|emoji| |plantName| ropar efter |eventType|. Dags att rädda dagen!",
+  "notificationBody3": "|emoji| |plantName| behöver |eventType|. Din gröna vän väntar på dig!",
+  "notificationBody4": "|emoji| |plantName| har väntat länge på |eventType|. Ge växten lite kärlek!",
+  "notificationBody5": "|emoji| |plantName| väntar fortfarande på |eventType|. Ge växten ny kraft!",
+  "notificationBody6": "|emoji| |plantName| är redo för |eventType|. Svik inte din gröna vän!",
+  "notificationBody7": "|emoji| |plantName| behöver |eventType|. Dags för en hjälteinsats!",
+  "notificationBody8": "|emoji| |plantName| längtar efter |eventType|. Gör din gröna vän glad igen!"
+}
